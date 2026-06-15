@@ -1,0 +1,21 @@
+# Environment
+.env
+Backend/UEH_Charity_Chain/.env
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Database
+db.sqlite3
+Backend/UEH_Charity_Chain/db.sqlite3
+
+# VS Code
+.vscode/
+
+# Build files
+dist/
+build/
